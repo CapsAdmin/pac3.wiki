@@ -2,7 +2,7 @@ Dropbox is the service people tend to use when uploading custom content for pac.
 
 https://www.dropbox.com/
 
-There isn't much to say here. You install it put stuff on your dropbox and grab the links to use in PAC.
+There isn't much to say here. You install it, put files on your dropbox and grab the links to use in PAC.
 
 See ["How do I link to a file or folder?"](https://www.dropbox.com/help/167/en) on how to do this.
 
