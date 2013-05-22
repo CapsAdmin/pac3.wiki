@@ -4,15 +4,13 @@ These are the programs we're going to use for this:
 
 * [Nifskope](http://niftools.sourceforge.net/wiki/NifSkope)
 * [Sagethumbs](https://code.google.com/p/sagethumbs/)
-* [Dropbox](https://www.dropbox.com)
 
 DDS files are textures and it may be easier to get a DDS plugin for photoshop if you already have that installed. I personally use sagethumbs for converting and and gimp for editing. For this mini tutorial we're just going to be using sagethumbs.
 
-* [Gimp](http://www.gimp.org/)
 * [Gimp DDS plugin](https://code.google.com/p/gimp-dds/)
 * [Photoshop DDS plugin](https://developer.nvidia.com/nvidia-texture-tools-adobe-photoshop)
 
-There's a few websites you can get custom content off. We're going to be using a mod one of the http://nexusmods.com/ websites for skyrim.
+There's a few websites you can get custom content off of. We're going to be using a mod one of the http://nexusmods.com/ websites for skyrim.
 
 ## 1. Download the mod
 
@@ -34,7 +32,7 @@ Once you've found the nif file open it up with nifskope.
 From nifskope you pretty much just do file -> export -> obj
 ![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_18-28-49.png)
 
-Then save it on your dropbox. Go [here](https://www.dropbox.com/help/167/en) if you're wondering how to share files to public with dropbox.
+Then upload it somewhere. See [[Using Dropbox]] if you want to use dropbox for it.
 
 ## 4. Use it in game
 Once you've gotten the link use it in the model field and it should look like this (with minor adjustments)
