@@ -12,9 +12,11 @@ Try to duplicate the model in your 3D program and invert the faces of the duplic
 ## Are you going to add a way to load custom ragdolls?
 I doubt I will add support for this because they require me to render the geometry in Lua which is going to be very slow.
 
+## My custom model looks fullbright!
+It's probably lacking normals so make sure you export with normals. I recommend using [Meshlab](http://meshlab.sourceforge.net/) to generate the normals. See the [[Using Meshlab]] page on how to use it specifically for custom models.
+
 ## Where do I find custom models?
 There are several places you can find custom models. I recommend looking at games that have mod support and then converting from there.
 
 Check out the [[Converting Gamebryo Models]] page to see how to convert from games like fallout and skyrim. Or [[Converting Source Models]] to see how to convert mdl to obj.
-
 
