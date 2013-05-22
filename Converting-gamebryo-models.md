@@ -52,7 +52,7 @@ _d stands for diffuse which is the color (this is what you want for now)
 _m stands for mask which is used for environment maps (such as cubemaps in source)
 _n stands for normal
 
-Right click the _d texture and convert it to .jpg. Sagethumbs should place a jpg in the same directory. Just move that to dropbox and get the public link.
+Right click the _d texture and convert it to .jpg. Sagethumbs should place a jpg in the same directory. 
 
 ![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_18-41-42.png)
 
