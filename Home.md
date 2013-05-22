@@ -1,10 +1,8 @@
 Here are some useful pages:
 * [[Beginners FAQ]]
 * [[Custom Models]]
-
 * [[Converting gamebryo models]]
 * [[Converting source models]]
-
 * [[Using dropbox]]
 
 External Links:
