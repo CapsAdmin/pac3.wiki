@@ -65,7 +65,7 @@ To use a custom model, use an url as model path.
 
 To use a custom texture, use png or jpg url as material path.
 
-![](http://www.photo-dictionary.com/photofiles/list/586/8796teapot.jpg)
+![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-45-37.png)
 
 To use a custom sound, you need to enable advanced mode and create the ogg part. Sounds require events to play and I don't want to cover that on this page.
 
