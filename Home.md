@@ -1,1 +1,1 @@
-Welcome to the pac3 wiki!
+Check out the [[Beginners FAQ]] on how to start using PAC3.
