@@ -78,7 +78,7 @@ It should give you a world selection of bones like this:
 
 Right click on the "..." button in the bone property would give you a selection/list of bones like this:
 
-![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-38-54.png)
+![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-46-43.png)
 
 When you see the bone you want, you click once and then select the bone out of the circle list.
 
