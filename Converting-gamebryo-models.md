@@ -10,6 +10,8 @@ DDS files are textures and it may be easier to get a DDS plugin for photoshop if
 * [Gimp DDS plugin](https://code.google.com/p/gimp-dds/)
 * [Photoshop DDS plugin](https://developer.nvidia.com/nvidia-texture-tools-adobe-photoshop)
 
+This also requires you to upload the converted files to some place. See [[Using Dropbox]] if you want to use dropbox for it.
+
 There's a few websites you can get custom content off of. We're going to be using a mod one of the http://nexusmods.com/ websites for skyrim.
 
 ## 1. Download the mod
