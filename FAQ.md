@@ -40,8 +40,8 @@ These keys alters property editor behavior if you hold them down:
 ## How do I edit bones?
 To edit outfit owner/your bones add bones to the group part, or the entity part if you're using that. If you want to modify the bones of a part just add add bones into the part itself.
 
-![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_16-48-25.png)
-![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_16-48-45.jpg)
+![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-31-53.png)
+![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-32-11.png)
 
 
 ## How do I choose a model?
@@ -58,128 +58,31 @@ and paste it in the model field
 
 ![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-03-28.png)
 
-[[File:Pac_model_select_chefHat.png]]
-
-===Choosing a model using the old Spawn Menu===
-Open the old spawn menu (Q) or using the one when given with PAC.
-
-Right click any model you want then click Copy to clipboard.
-
-[[File:Spawn_menu_copy_to_clipboard.png]]
-
-Paste your path you just copied into the model field.
-
-[[File:Pac_model_selection_highlighted_old.png]]
-[[File:Pac_model_property_old.png]]
-
-==How do I use custom models and textures?==
+==How do I use custom content?==
 To use a custom model, use an url as model path.
 
-[[File:Pac_model_custom_obj.png]]
+![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-34-51.png)
 
 To use a custom texture, use png or jpg url as material path.
 
-[[File:Pac_material_custom_material.png]]
+![](http://www.photo-dictionary.com/photofiles/list/586/8796teapot.jpg)
 
-'''End Result'''
+To use a custom sound, you need to enable advanced mode and create the ogg part. Sounds require events to play and I don't want to cover that on this page.
 
-[[File:Caps_pot_head.png]]
+## How do I make the model follow something other than the head?
 
-''Yes, everyone can see the custom model or texture.''
+Left click on the "..." button in the bone property.
+![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-38-54.png)
 
-==How do I get a list of X/bones to choose from?==
-Left click on the "..." button in the bone property. It should give you a world selection of bones like this:
-
-[[File:Pac_bone_selector.png]]
+It should give you a world selection of bones like this:
 
 Right click on the "..." button in the bone property would give you a selection/list of bones like this:
 
-[[File:Pac_bone_selector_list.png]]
+![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-38-54.png)
 
-==How do I edit another entity?==
-You need to change the owner of your outfit to be on the entity specified. It's defined in the root part of your outfit, normally a group.
+When you see the bone you want, you click once and then select the bone out of the circle list.
 
-You can either select the entity explicitly, or type a partial or full name of the entity you want to edit.
+You can also right click on the "..." button to get a more standard list.
 
-[[File:Pac_owner_name_selection.png]] [[File:Pac_owner_select_entity.png]][[File:Pac_owner_entity_selected.png]]
-
-If you type "bolt" as the owner name, it will automatically attach itself to the bolt you shoot from your crossbow. Because every time an entity created or removed that you own it will try to find the closest to what owner name is and attach to that entity.
-
-'''''Please note that the way owner filtering works is still a WIP since I have no clear way of knowing if you actually own an entity or not clientside.'''''
-==''What is autosave and autoload?''==
-"autosave" is there as a backup in case Garry's mod crashes. It saves every time you do a modification.
-
+## What is autoload?
 "autoload" is the session that will automatically wear on server when you spawn
-==How do I convert my PAC2 outfit to PAC3?==
-First of all you need to have PAC2 installed along with PAC3 to do this. (they work fine together by the way)
-
-Wear your PAC2 config and type "pac_convert_pac2_config" in your console. Then open the PAC3 editor to see the results.
-
-It might be a good idea to unwear your PAC2 config afterwards so it doesn't interfere.
-==What is the jiggle part?==
-The jiggle part behaves similar to jiggle bones. To get it working, you add a part as a child to the jiggle part. 
-
-The jiggle part will then make its children jiggle.
-==What is the material part?==
-The material part modifies parent parts material. It will let you control the amount of phong or rimlighting or change bumpmap even. 
-
-It is intended for advanced users, but you are free to experiment. 
-
-The basetexture needs to be made before it's usable.
-
-[[File:Pac_edit_material.png]] [[File:Pac_edit_material_properties.png]]
-
-==How do I use / what are "events"?==
-Events is the new "weapon class".
-
-All event does is hide parent part based on a condition which is either true or false just like weapon class.
-
-Conditions can be if you're out of ammo, if your flash light is on or if you're shooting and so on. 
-
-Here's how to create a "weapon class" event like in PAC2 using screenshots:
-
-[[File:Pac_tutorial_events_1.png]]
-[[File:Pac_tutorial_events_2.png]]
-[[File:Pac_tutorial_events_3.png]]
-[[File:Pac_tutorial_events_4.png]]
-[[File:Pac_tutorial_events_5.png]]
-[[File:Pac_tutorial_events_6.png]]
-[[File:Pac_tutorial_events_7.png]]
-[[File:Pac_tutorial_events_8.png]]
-[[File:Pac_tutorial_events_9.png]]
-[[File:Pac_tutorial_events_10.png]]
-[[File:Pac_tutorial_events_11.png]]
-[[File:Pac_tutorial_events_12.png]]
-
-This event makes it so the hoverball is only shown when I have the crowbar selected. Now you can try and change the steps around to see what you can come up with. :)
-
-You might be interested in the "animation event" which have the following valid events:
-*attack primary
-*swim
-*flinch rightleg
-*flinch leftarm
-*flinch head
-*cancel
-*attack secondary
-*flinch rightarm
-*jump
-*snap yaw
-*attack grenade
-*custom
-*cancel reload
-*reload loop
-*custom gesture sequence
-*custom sequence
-*spawn
-*doublejump
-*flinch leftleg
-*flinch chest
-*die
-*reload end
-*reload
-*custom gesture
-The time argument in animation events is how long the event should be triggered.
-
-'''''Note that the way of creating events might change in the future. I believe it's a little too technical and can be simplified.'''''
-=='''''Credits'''''==
-'''''Screenshots & Guide by CapsAdmin - All Rights Reserved.'''''
