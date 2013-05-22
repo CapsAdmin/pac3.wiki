@@ -5,6 +5,8 @@ These are the programs we're going to use for this:
 * [Crafty](http://nemesis.thewavelength.net/index.php?p=45)
 * [VTFEdit](http://nemesis.thewavelength.net/index.php?c=178)
 
+This also requires you to upload the converted files to some place. See [[Using Dropbox]] if you want to use dropbox for it.
+
 We'll use garrysmod.org for this.
 
 ## 1. Download a mod
