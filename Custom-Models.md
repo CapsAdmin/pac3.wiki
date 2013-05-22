@@ -1,5 +1,8 @@
 FAQ for custom models:
 
+## Where do I upload my obj files?
+I use dropbox. See [[Using Dropbox]]. As long as the link is direct it should work.
+
 ## Does PAC support any other model format?
 PAC supports .obj only at the moment. 
 
