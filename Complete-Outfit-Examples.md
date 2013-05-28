@@ -1,4 +1,4 @@
-PAC3 already comes with a bunch of examples that should let you know how to do things like custom spray and making pets. This page is intended for people who already know to make outfits, but are curious on how I work with PAC or just want to see something different. I would much rather have you make your own outfits rather than taking existing outfits. (I would love to see them remixed though!)
+PAC3 already comes with a bunch of examples that should let you know how to do things like custom spray and making pets. This page is intended for people who already know to make outfits, but are curious on how I work with PAC or just want to see something different for inspirational purposes. I would much rather have you make your own outfits rather than taking existing outfits. (I would love to see mine remixed though!)
 
 However, you can download outfits I've made [here](https://www.dropbox.com/sh/cs1g92dxq6899cg/jWr4ey6-BE), which is a live version of my finished pac3 folder, so new outfits are added as I make them. 
 
