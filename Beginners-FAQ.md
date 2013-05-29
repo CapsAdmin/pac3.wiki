@@ -58,7 +58,7 @@ and paste it in the model field
 
 ![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-03-28.png)
 
-==How do I use custom content?==
+## How do I use custom content?
 To use a custom model, use an url as model path.
 
 ![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-34-51.png)
