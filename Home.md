@@ -12,5 +12,5 @@ Advanced:
 * [[Custom Models]]
 
 External Links:
-* [Facepunch Thread](http://facepunch.com/showthread.php?t=887940)
+* [Facepunch Thread](http://facepunch.com/showthread.php?t=1251238)
 * [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=104691717)
