@@ -86,3 +86,6 @@ You can also right click on the "..." button to get a more standard list.
 
 ## What is autoload?
 "autoload" is the session that will automatically wear on server when you spawn
+
+## What is autosave?
+If the server crashes, Or you are kicked while doing a PAC, Autosave is your savior. Just join the same server, Or any server with PAC 3 and load autosave and you get the PAC back.
