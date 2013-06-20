@@ -85,7 +85,7 @@ When you see the bone you want, you click once and then select the bone out of t
 You can also right click on the "..." button to get a more standard list.
 
 ## What is autoload?
-"autoload" is the session that will automatically wear on server when you spawn
+When you are saving your PAC, You see "autoload". Autoload means that the PAC You have autoload on, Will automatically load when you spawn.
 
 ## What is autosave?
 If you get disconnected from the server without having the chance to save your PAC, Autosave will automaticly save your PAC. So when you join the server again, Or any server with PAC, You load autosave and your PAC work will be back.
