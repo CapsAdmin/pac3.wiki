@@ -13,30 +13,6 @@ Right click in the tree and select a part. Parts should be in groups, so if you 
 
 ![](https://dl.dropbox.com/u/244444/ShareX/2013-05/2013-05-22_17-30-52.png)
 
-## Are there any hot keys?
-"CTRL + E" = focus toggle + hide the editor
-"ALT + E" = focus toggle
-
-"CTRL + M" = save group
-
-"CTRL + N" = wear group
-
-"CTRL + Z" = undo
-
-"CTRL + SHIFT + Z" = redo
-
-"UP" = zoom in "DOWN" = zoom out
-
-
-
-These keys alters property editor behavior if you hold them down:
-
-"SHIFT" = change all numbers in a vector
-
-"CTRL" = round number
-
-"ALT" = more precision
-
 ## How do I edit bones?
 To edit outfit owner/your bones add bones to the group part, or the entity part if you're using that. If you want to modify the bones of a part just add add bones into the part itself.
 
@@ -83,10 +59,3 @@ Right click on the "..." button in the bone property would give you a selection/
 When you see the bone you want, you click once and then select the bone out of the circle list.
 
 You can also right click on the "..." button to get a more standard list.
-
-## What is autoload?
-When you are saving your PAC, You see "autoload". Autoload means that the PAC You have autoload on, Will automatically load when you spawn.
-
-## What is autosave?
-If you get disconnected from the server without having the chance to save your PAC, Autosave will automaticly save your PAC. So when you join the server again, Or any server with PAC, You load autosave and your PAC work will be back.
-
