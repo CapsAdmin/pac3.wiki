@@ -1,5 +1,5 @@
 ## How do you make the player invisible?
-Add the entity part and set its alpha to 0. The entity part acts like a moddel part, but it controls your player model instead. 
+Add the entity part and set its alpha to 0. The entity part acts like a model part, but it controls your player model instead. 
 If you see eyes and mouth you can set the material to something random as a workaround.
 You can also use hide entity but it's a different method.
 
