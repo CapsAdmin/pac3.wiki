@@ -1,7 +1,7 @@
 ## How do you make the player invisible?
 Add the entity part and set its alpha to 0. The entity part acts like a model part, but it controls your player model instead. 
 If you see eyes and mouth you can set the material to something random as a workaround.
-You can also use hide entity but it's a different method.
+You can also use hide entity but it uses a different method of hiding the player which can cause some issues.
 
 ## How do I do a headhack?
 1. Make your player invisible.
