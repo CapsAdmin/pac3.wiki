@@ -10,6 +10,7 @@ Tutorials:
 Advanced:
 * [[Complete Outfit Examples]]
 * [[Custom Models]]
+* [[PAC in gamemodes]]
 
 External Links:
 * [Facepunch Thread](http://facepunch.com/showthread.php?t=1251238)
