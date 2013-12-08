@@ -65,4 +65,6 @@ The outfit table itself is used as a key. You also don't have to use pac.luadata
 
 	local outfit = {*paste here*}
 
-So the outfit data is stored inside the Lua file itself.
+So the outfit data is stored inside the Lua file itself.¨
+
+You can also use pac.SetupSWEP which makes it so the outfit owner is the player instead of the weapon entity itself.
