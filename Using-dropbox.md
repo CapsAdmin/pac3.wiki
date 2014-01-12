@@ -2,9 +2,7 @@ Dropbox is the service people tend to use when uploading custom content for pac.
 
 https://www.dropbox.com/
 
-Put files in your public dropbox folder and grab the links to use in PAC.
-
-If you don't have a public folder go here to enable it:
+Once you have it installed, enable the public folder:
 https://www.dropbox.com/enable_public_folder
 
-Once the file is in your Public folder, simply right-click it and choose Copy public link from the menu.
+Put your file in the public folder. Once it's done uploading, right-click on the file and choose "copy public link" from the menu.
