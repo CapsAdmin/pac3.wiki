@@ -1,7 +1,16 @@
-# How do I prevent players from loading their own outfits?
-Getting rid of the editor will fix this. See the below.
+# How can I restrict pac to donators only?
+	hook.Add("PrePACConfigApply", "donators only", function(ply, outfit_data)
+		if not ply:IsDonator() then
+			return false, "give us money!"
+		end
+	end)
+the code should be in lua/autorun/server/
 
-# How get rid of the editor?
+# How can I restrict camera movement?
+set pac_restrictions on the server to 1
+this wont stop cheaters though!
+
+# How do i  get rid of the editor?
 
 To get rid of the editor remove these files:
 
