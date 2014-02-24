@@ -10,22 +10,19 @@ the code should be in lua/autorun/server/
 set pac_restrictions on the server to 1
 this wont stop cheaters though!
 
-# How do i  get rid of the editor?
+# How do I get rid of the editor?
 
-There are two ways to do this. The quick and dirty way is this:
 Remove these files:
 
 addons/pac3/lua/editor/*
 
 addons/pac3/lua/autorun/pac_editor_init.lua
 
-Alternatively you can add more finegrained control to the editor using the PrePACEditorOpen hook.
+# How do I prevent the editor from being opened?
+
+You can do this using the PrePACEditorOpen hook.
 Example:
 ```
-if SERVER then
-	AddCSLuaFile( )
-end
-
 hook.Add( "PrePACEditorOpen", "RestrictToSuperadmin", function( ply )
 	if not ply:IsSuperAdmin( ) then
 		return false
@@ -33,6 +30,7 @@ hook.Add( "PrePACEditorOpen", "RestrictToSuperadmin", function( ply )
 end )
 ```
 This example allows only superadmins to open the editor. This should be put in lua/autorun. 
+Note that this does not prevent additional editor features, such as wearing on server which can be done through console commands.
 
 # How do I attach parts to my entity?
 
