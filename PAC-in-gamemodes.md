@@ -12,11 +12,27 @@ this wont stop cheaters though!
 
 # How do i  get rid of the editor?
 
-To get rid of the editor remove these files:
+There are two ways to do this. The quick and dirty way is this:
+Remove these files:
 
 addons/pac3/lua/editor/*
 
 addons/pac3/lua/autorun/pac_editor_init.lua
+
+Alternatively you can add more finegrained control to the editor using the PrePACEditorOpen hook.
+Example:
+```
+if SERVER then
+	AddCSLuaFile( )
+end
+
+hook.Add( "PrePACEditorOpen", "RestrictToSuperadmin", function( ply )
+	if not ply:IsSuperAdmin( ) then
+		return false
+	end
+end )
+```
+This example allows only superadmins to open the editor. This should be put in lua/autorun. 
 
 # How do I attach parts to my entity?
 
