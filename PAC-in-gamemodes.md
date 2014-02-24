@@ -18,6 +18,8 @@ addons/pac3/lua/editor/*
 
 addons/pac3/lua/autorun/pac_editor_init.lua
 
+this will also get rid of features such as being able to wear outfits on the server
+
 # How do I prevent the editor from being opened?
 
 You can do this using the PrePACEditorOpen hook.
