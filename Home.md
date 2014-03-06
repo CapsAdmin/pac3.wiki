@@ -6,6 +6,7 @@ Tutorials:
 * [[Converting gamebryo models]]
 * [[Converting source models]]
 * [[Playing sounds using the animation event]]
+* [[Video Tutorials]]
 
 Advanced:
 * [[Complete Outfit Examples]]
