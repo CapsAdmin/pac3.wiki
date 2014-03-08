@@ -1,5 +1,5 @@
 ## How do I hide bones?
-You can't. The closest thing would be to set the bones size to 0.01. If you set the bone size to 0 it would stop functioning as a bone. See "how do I headhack?" for a more detailed explanation.
+You can't. The closest thing would be to set the bones size to 0.01. If you set the bone size to 0 it would stop functioning as a bone. See "how do I headhack?" for ad more detailed explanation.
 
 ## How do you make the player invisible?
 Add the entity part and set its alpha to 0. The entity part acts like a model part, but it controls your player model instead. 
