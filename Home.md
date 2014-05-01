@@ -5,13 +5,13 @@ Here are some useful pages:
 Tutorials:
 * [[Converting gamebryo models]]
 * [[Converting source models]]
-* [[In Depth Guide to bringing Custom Models and Textures into PAC3]]
 * [[Playing sounds using the animation event]]
 * [[Video Tutorials]]
 
 Advanced:
 * [[Complete Outfit Examples]]
 * [[Custom Models]]
+* [[In Depth Guide to bringing Custom Models and Textures into PAC3]]
 * [[PAC in gamemodes]]
 
 External Links:
