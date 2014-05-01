@@ -5,7 +5,7 @@ Here are some useful pages:
 Tutorials:
 * [[Converting gamebryo models]]
 * [[Converting source models]]
-* [[[Guide] Custom Models and Textures in PAC3]]
+* [[Custom Models and Textures in PAC3]]
 * [[Playing sounds using the animation event]]
 * [[Video Tutorials]]
 
