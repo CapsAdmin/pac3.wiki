@@ -1,4 +1,4 @@
-*Guide by Ameno
+*Guide by Ameno*
 
 ![](https://dl.dropboxusercontent.com/u/45290125/GMOD/swag.png)
 
