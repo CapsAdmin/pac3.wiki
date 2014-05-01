@@ -1,5 +1,7 @@
 *Guide by Ameno
 
+![](https://dl.dropboxusercontent.com/u/45290125/GMOD/swag.png)
+
 
 (I am attempting to adapt this guide from a thread I made on a phpBB forum)
 
