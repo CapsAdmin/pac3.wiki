@@ -1,4 +1,4 @@
-Here are some useful pages:
+Beginners:
 * [[Beginners FAQ]]
 * [[Using dropbox]]
 
