@@ -11,7 +11,7 @@ Tutorials:
 Advanced:
 * [[Complete Outfit Examples]]
 * [[Custom Models]]
-* [[In Depth Guide to bringing Custom Models and Textures into PAC3]]
+* [[In Depth Guide to Bringing Custom Models and Textures into PAC3]]
 * [[PAC in gamemodes]]
 
 External Links:
