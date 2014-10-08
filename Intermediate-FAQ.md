@@ -44,6 +44,6 @@ These keys alters property editor behavior if you hold them down:
 
 "SHIFT" = change all numbers in a vector
 
-"CTRL" = round numbhttps://github.com/CapsAdmin/pac3/wiki/_previewer
+"CTRL" = round number
 
 "ALT" = more precision
