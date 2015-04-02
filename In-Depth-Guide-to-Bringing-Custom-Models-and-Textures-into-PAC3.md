@@ -128,7 +128,7 @@ Go back to Dropbox, find the JPEG of the texture you wanted, Copy the Public lin
 
 * Sometimes a texture will load up completely black, or another player will say they see a black texture, while you or another say it's loading up fine. It's different for every player, and it happens a lot more often if the JPG isn't exactly 1024x1024 in size.
 
-* If a model just simply doesn't show up, it's either too large, or it just won't work. Happened to me a couple times. (Try not use an OBJ larger than 5MB)
+* If a model just simply doesn't show up, or it's all broken and mangled looking, it's either too large in filesize, or it just won't work. Happened to me a couple times. (Try not use an OBJ larger than 3MB)
 
 
 That's it for this guide. If you're having any problems with the programs, you should probably search somewhere else for help getting them started. If you need me to be more descriptive about something, I will try to add it to this post. I hope you understand this is the reason why people never answer you when you ask how to do this. It's a lengthy but easy process that just has too many steps to explain without a guide and proper knowledge.
