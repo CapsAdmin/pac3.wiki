@@ -2,6 +2,7 @@
 
 ![](https://dl.dropboxusercontent.com/u/45290125/GMOD/swag.png)
 
+## The Dropbox portion of this guide may be outdated. You just have to find a way to get public links from files.
 
 (I am attempting to adapt this guide from a thread I made on a phpBB forum)
 
