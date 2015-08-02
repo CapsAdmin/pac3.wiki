@@ -104,12 +104,12 @@ Now what you want to do is click File -> Export and choose where you want to exp
 
 
 ### STEP 6:
-Now that you have your model and material/texture as an OBJ and JPEG file, you want to put these on a website so you can stream them in PAC. The thing almost everyone uses is Dropbox. Make a Dropbox account if you don't have one: [Dropbox.com](https://www.dropbox.com). Next, you want to open Dropbox and make a new folder. Then you put the OBJ and JPEG in there. If you want to stay organized, like me, make a folder INSIDE the folder you just made. In this case, I am going to make a folder called Hoxton Mask. Now, when you're in the folder you want, upload the OBJ and the JPEG file to this folder.
+Now that you have your model and material/texture as an OBJ and JPEG file, you want to put these on a website so you can stream them in PAC. The thing almost everyone uses is Dropbox. Make a Dropbox account if you don't have one: [Dropbox.com](https://www.dropbox.com) (I use Copy, https://www.copy.com) Next, you want to open Dropbox and make a new folder. Then you upload the OBJ and JPEG into that folder. If you want to stay organized like how I try to, make a folder INSIDE the folder you just made. In this case, I am going to make a folder called Hoxton Mask. Now, when you're in the folder you want, upload the OBJ and the JPEG file to this folder.
 ![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu20.png)
 
 
 Alright, so let's say you want to use the OBJ in PAC. Click on the listing for the OBJ you want in dropbox (In this case, Hoxton Mask) and click on ![](http://i55.servimg.com/u/f55/18/38/87/56/0_pac_10.png)
-* THIS METHOD WILL BE DIFFERENT IF YOU HAVE AN OLD DROPBOX ACCOUNT THAT STILL HAS A PUBLIC FOLDER. IF THIS APPLIES TO YOU, YOU UPLOAD THE MODELS AND TEXTURES TO YOUR PUBLIC FOLDER AND YOU CLICK COPY PUBLIC LINK INSTEAD OF THE SHARE BUTTON
+* THIS WHOLE METHOD WILL BE DIFFERENT DEPENDING ON IF YOU HAVE AN OLDER OR NEWER DROPBOX ACCOUNT. DROPBOX HAD A NUMBER OF DESIGN CHANGES AND I'M NOT EXACTLY SURE HOW THEY ALL WORK. TO PUT IT SIMPLY, THE GOAL HERE IS TO GET A PUBLIC LINK. IT HAS TO BE A LINK THAT, IF YOU SEND IT TO SOMEONE, THEY HAVE THE OPTION TO DOWNLOAD THE OBJ FROM THE BROWSER, OR IT WILL START DOWNLOADING AUTOMATICALLY
 
 A popup should now appear:
 ![](http://i55.servimg.com/u/f55/18/38/87/56/0_pac_11.png)
