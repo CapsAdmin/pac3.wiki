@@ -1,8 +1,7 @@
 #Proxy Expressions#
 This page will show you every function for expressions within the proxy part.
 
-***
-
+##Functions##
 * owner_position - Position of the part owner
 * owner_fov - Field of View (FOV) of the owner
 * visible - Is the part visible within x radius - visible(radius)
@@ -41,3 +40,12 @@ This page will show you every function for expressions within the proxy part.
 * player_color_b - Blue value of player color
 * hsv_to_color - Converts HSV value into RGB value hsv_to_color(h,s,v)
 * lerp - Lerp from one value to another - lerp(speed,valuea,valueb)
+
+##Math functions##
+* none - Self explanatory
+* [sin](http://wiki.garrysmod.com/page/math/sin) - Sine wave - Example: sin(time()*100)*10 will create a strobe effect
+* [cos](http://wiki.garrysmod.com/page/math/cos) - Cosine wave - Example: cos(time())*10 will create a slower fade effect
+* [tan](http://wiki.garrysmod.com/page/math/tan) - Tangent - Example: tan(time())*10 will fade out and reset
+* [abs](http://wiki.garrysmod.com/page/math/abs) - Absolute value - Example: abs(sin(time())*100) will only output the positive value of a sine wave
+* mod - Unclear
+* sgn - Unclear
