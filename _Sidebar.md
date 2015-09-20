@@ -14,6 +14,9 @@ Tutorials:
 * [[Playing sounds using the animation event]]
 * [[Video Tutorials]]
 
+Documentation:
+* [[Proxy Expressions]]
+
 External Links:
 * [Facepunch Thread](http://facepunch.com/showthread.php?t=1251238)
 * [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=104691717)
