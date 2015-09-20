@@ -14,6 +14,9 @@ Advanced:
 * [[In Depth Guide to Bringing Custom Models and Textures into PAC3]]
 * [[PAC in gamemodes]]
 
+Documentation:
+* [[Proxy Expressions]]
+
 External Links:
 * [Facepunch Thread](http://facepunch.com/showthread.php?t=1251238)
 * [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=104691717)
