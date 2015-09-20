@@ -46,6 +46,6 @@ This page will show you every function for expressions within the proxy part.
 * [sin](http://wiki.garrysmod.com/page/math/sin) - Sine - Example: sin(time())*10 will create a fade
 * [cos](http://wiki.garrysmod.com/page/math/cos) - Cosine - Example: cos(time())*10 will create a slower fade effect
 * [tan](http://wiki.garrysmod.com/page/math/tan) - Tangent - Example: tan(time())*10 will fade out and reset
-* [abs](http://wiki.garrysmod.com/page/math/abs) - Absolute value - Example: abs(sin(time())*10) will only output the positive value of a sine wave
+* [abs](http://wiki.garrysmod.com/page/math/abs) - Absolute value - Example: abs(sin(time())*10) will only output the positive value of a sine
 * mod - Unclear
 * sgn - Unclear
