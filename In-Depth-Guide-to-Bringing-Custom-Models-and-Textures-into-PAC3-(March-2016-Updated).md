@@ -2,7 +2,7 @@
 
 ![](https://dl.dropbox.com/s/lmfp9u2qwgydvyf/2016-01-17_19-15-07.png?dl=0)
 
-## Edited March 7th 2016 to update info on modern Dropbox and the recently defunct Copy website.
+## Edited March 7th 2016 to update the method with how Dropbox works now, and to remove info about the recently/soon to be defunct Copy website.
 
 (I am attempting to adapt this guide from a thread I made on a phpBB forum)
 
