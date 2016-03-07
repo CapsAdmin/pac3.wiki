@@ -16,7 +16,7 @@ So this is a descriptive guide on how I import OBJ's and textures into PAC3 for 
 
 
 
-## Before you read, here's a couple things you should not expect to be able to do with this method:
+## Before you read, here's a couple things you should not expect to be able to do after following this guide:
 
 * Import entire ragdolls and bonemerge them to your body.
 When you convert a model to an OBJ, all the bones vanish. The reason you see some people using full on bodies is because we cut the models up limb by limb in a modeling program, and export each one, one at a time as a separate model. We then spend time lining up each body part to every corresponding bone on the player model. An example of this is the Canti/Kanti PAC I made:
