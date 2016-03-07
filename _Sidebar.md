@@ -5,7 +5,7 @@ Beginners:
 Advanced:
 * [[Complete Outfit Examples]]
 * [[Custom Models]]
-* [[In Depth Guide to Bringing Custom Models and Textures into PAC3]]
+* [[In Depth Guide to Bringing Custom Models and Textures into PAC3 (March 2016 Updated)]]
 * [[PAC in gamemodes]]
 
 Tutorials:
