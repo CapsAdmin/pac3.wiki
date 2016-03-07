@@ -1,6 +1,6 @@
 *Guide by Ameno*
 
-![](https://dl.dropboxusercontent.com/u/45290125/GMOD/swag.png)
+![](https://dl.dropbox.com/s/lmfp9u2qwgydvyf/2016-01-17_19-15-07.png?dl=0)
 
 ## Edited March 7th 2016 to update info on modern Dropbox and the recently defunct Copy website.
 
