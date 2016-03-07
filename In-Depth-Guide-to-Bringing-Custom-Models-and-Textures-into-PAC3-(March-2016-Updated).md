@@ -2,13 +2,13 @@
 
 ![](https://dl.dropboxusercontent.com/u/45290125/GMOD/swag.png)
 
-## The Dropbox portion of this guide may be outdated. You just have to find a way to get public links from files.
+## Edited March 7th 2016 to update info on modern Dropbox and the recently defunct Copy website.
 
 (I am attempting to adapt this guide from a thread I made on a phpBB forum)
 
 So I've noticed within the last year that plenty of people don't get the concept of importing custom models into Garry's Mod through PAC.
 
-This results in people using workshop models that only they have on their client, causing most other people to see ERROR's.
+This results in people using workshop models that only they have on their client, causing most other people to see Half-Life 2 water cans (the default ERROR model in PAC).
 
 
 So this is a descriptive guide on how I import OBJ's and textures into PAC3 for everyone to see.
@@ -19,7 +19,7 @@ So this is a descriptive guide on how I import OBJ's and textures into PAC3 for 
 ## Before you read, here's a couple things you should not expect to be able to do with this method:
 
 * Import entire ragdolls and bonemerge them to your body.
-When you convert a model to an OBJ, all the bones vanish. The reason you see some people like me using full on bodies is because I cut the models up limb by limb in a modeling program, and export each one, one at a time. I then spend time lining up each body part to every corresponding bone on my body. An example of this is the Canti/Kanti PAC I made:
+When you convert a model to an OBJ, all the bones vanish. The reason you see some people using full on bodies is because we cut the models up limb by limb in a modeling program, and export each one, one at a time as a separate model. We then spend time lining up each body part to every corresponding bone on the player model. An example of this is the Canti/Kanti PAC I made:
 
 ![](https://dl.dropboxusercontent.com/u/45290125/GMOD/ss%20(2014-04-16%20at%2008.26.21).jpg)
 
@@ -43,7 +43,7 @@ Crafty is a multi-purpose program. In this case, you will be using it to open Mo
 
 
 ### STEP 3 (Skip step if you don't want something from a Workshop addon)
-[GET GMAD EXTRACTOR](https://copy.com/WPCo9WV11iF1srHO):
+[GET GMAD EXTRACTOR](http://www.treesoft.dk/gmod/gmad/):
 Use this program if you plan on using models and materials from your WORKSHOP addons. You don't need this if you find your models and materials elsewhere.
 When you subscribe to a workshop addon, it will appear in your Addons folder as a .gma file. This is basically a .zip or .rar archive, except it's a special Garry's Mod specific format that requires the GMAD Extractor to open and extract it.
 
@@ -69,10 +69,10 @@ and find the .gma file associated with the addon you want:
 In this case, I subscribed to Payday2 Clown masks. I want to open it. So I find it in my addons folder, and double click it. So the GMA file should now appear in the extractor like this:
 ![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu14.png)
 
-NOW. Double click on the listing you want, in this case, it's the Clown Masks. Or click on it once, and then hit SELECT. You should now be back at the main screen, but with this: 
+Double click on the listing you want, in this case, it's the Clown Masks. Or click on it once, and then hit SELECT. You should now be back at the main screen, but with this: 
 ![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu15.png)
 
-NOW. Click on EXTRACT ALL. Pick on any folder you want. In this case, I am going to make a folder called Payday 2 masks somewhere, and extract them there.
+Click on EXTRACT ALL. Pick any folder you want to extract it to. In this case, I am going to make a folder called Payday 2 masks somewhere, and extract them there.
 Now that this is done, navigate to where you extracted it to. This is everything that was inside that .gma file you extracted.
 
 
@@ -104,20 +104,24 @@ Now what you want to do is click File -> Export and choose where you want to exp
 
 
 ### STEP 6:
-Now that you have your model and material/texture as an OBJ and JPEG file, you want to put these on a website so you can stream them in PAC. The thing almost everyone uses is Dropbox. Make a Dropbox account if you don't have one: [Dropbox.com](https://www.dropbox.com) (I use Copy, https://www.copy.com) Next, you want to open Dropbox and make a new folder. Then you upload the OBJ and JPEG into that folder. If you want to stay organized like how I try to, make a folder INSIDE the folder you just made. In this case, I am going to make a folder called Hoxton Mask. Now, when you're in the folder you want, upload the OBJ and the JPEG file to this folder.
+Now that you have your model and material/texture as an OBJ and JPEG file, you want to put these on a website so you can stream them in PAC. The thing almost everyone uses is Dropbox. Make a Dropbox account if you don't have one: [Dropbox.com](https://www.dropbox.com). Next, you want to open Dropbox and make a new folder. Then you upload the OBJ and JPEG into that folder. If you want to stay organized like how I try to, make a folder INSIDE the folder you just made. In this case, I am going to make a folder called Hoxton Mask. Now, when you're in the folder you want, upload the OBJ and the JPEG file to this folder.
 ![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu20.png)
 
 
-Alright, so let's say you want to use the OBJ in PAC. Click on the listing for the OBJ you want in dropbox (In this case, Hoxton Mask) and click on ![](http://i55.servimg.com/u/f55/18/38/87/56/0_pac_10.png)
-* THIS WHOLE METHOD WILL BE DIFFERENT DEPENDING ON IF YOU HAVE AN OLDER OR NEWER DROPBOX ACCOUNT. DROPBOX HAD A NUMBER OF DESIGN CHANGES AND I'M NOT EXACTLY SURE HOW THEY ALL WORK. TO PUT IT SIMPLY, THE GOAL HERE IS TO GET A PUBLIC LINK. IT HAS TO BE A LINK THAT, IF YOU SEND IT TO SOMEONE, THEY HAVE THE OPTION TO DOWNLOAD THE OBJ FROM THE BROWSER, OR IT WILL START DOWNLOADING AUTOMATICALLY
+Alright, so let's say you want to use the OBJ in PAC. Click on the listing for the OBJ you want in dropbox (In this case, it's the Headless Horsemann's head) and click on ![](https://dl.dropboxusercontent.com/s/82uplzfqued2ocf/2016-03-07_15-28-16.png?dl=0) the Share button on the right
+* For this screenshot and the next couple, I have updated it in 2016. I am using a different model as an example here.
 
 A popup should now appear:
-![](http://i55.servimg.com/u/f55/18/38/87/56/0_pac_11.png)
+![](https://dl.dropboxusercontent.com/s/85ktowe1dyin5jg/2016-03-07_15-28-56.png?dl=0)
 
-Click on GET LINK,  Go into PAC, make a model part, and paste that URL you copied from dropbox into the model field. Depending on how large the model is, it will eventually load up but you will notice it's missing textures.
+Copy the URL at the top that ends with dl=0. Go into PAC, make a model part, and paste that URL you copied from Dropbox into the model field. Depending on how large the model is, it will eventually load up but you will notice it's missing textures.
 ![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu13.jpg)
 
-Go back to Dropbox, find the JPEG of the texture you wanted, Copy the Public link for that, go back to the model in PAC, and paste the texture URL in the Material field for that model. Give it a moment, and the texture should finally load up.
+Go back to Dropbox, find the JPEG of the texture you wanted, Copy the link for that, it will look like this: https://www.dropbox.com/s/a29cbkl0o4b784/my_texture.jpg?dl=0. 
+In order to make it work, all you have to do is change the www. to dl. just like this 
+https://dl.dropbox.com/s/a29cbkl0o4b784/my_texture.jpg?dl=0 
+
+go back to the model in PAC, and paste the texture URL with dl. instead of www. in the Material field for that model. Give it a moment, and the texture should finally load up.
 ![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu14.jpg)
 
 
@@ -126,9 +130,9 @@ Go back to Dropbox, find the JPEG of the texture you wanted, Copy the Public lin
 ### After notes:
 * If you apply the texture, and you notice it looks extremely blocky/pixelated, change the "Texture Filter" field on that model in PAC to 2. 2 will smooth out the texture and make it look nicer. Every other number does nothing.
 
-* Sometimes a texture will load up completely black, or another player will say they see a black texture, while you or another say it's loading up fine. It's different for every player, and it happens a lot more often if the JPG isn't exactly 1024x1024 in size.
+* Sometimes a texture will load up completely black, or another player will say they see a black texture, while you or another say it's loading up fine. It's different for every player, and it happens a lot more often if the JPG isn't exactly 1024x1024 in size. You can also try 512x512 or even 256x256 dimensions if you're still having problems. Texture quality maybe look worse...
 
-* If a model just simply doesn't show up, or it's all broken and mangled looking, it's either too large in filesize, or it just won't work. Happened to me a couple times. (Try not use an OBJ larger than 2-3MB, 3 is the absolute max.)
+* If a model just simply doesn't show up, or it's all broken and mangled looking, it's either too large in filesize, or it just won't work. Happened to me a couple times. (Try not use an OBJ larger than 2MB. I have had it happen to me on a 1.5MB model once.)
 
 
 That's it for this guide. If you're having any problems with the programs, you should probably search somewhere else for help getting them started. If you need me to be more descriptive about something, I will try to add it to this post. I hope you understand this is the reason why people never answer you when you ask how to do this. It's a lengthy but easy process that just has too many steps to explain without a guide and proper knowledge.
