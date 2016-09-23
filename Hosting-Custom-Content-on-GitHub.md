@@ -18,5 +18,7 @@ This gude will take you through the process of using GitHub to host your custom 
 2. Copy the URL
 3. Remove `blob/`
 4. Change `github.com` to `raw.githubusercontent.com`
+
 Your URL should look like `https://raw.githubusercontent.com/username/repo/master/file.ext`
+
 5. Put into PAC
