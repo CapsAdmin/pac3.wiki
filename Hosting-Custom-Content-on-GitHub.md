@@ -22,3 +22,10 @@ This gude will take you through the process of using GitHub to host your custom 
 Your URL should look like `https://raw.githubusercontent.com/username/repo/master/file.ext`
 
 5. Put into PAC
+
+# Limits?
+As far as I know there are no repository size limits.
+- The maximum **file size** is **10GB** (not really anything to worry about)
+- The maximum **files per upload/commit** is **100**
+
+There should also be no trafic limits but I'm sure it's like 100 requests an hour or something per file.
