@@ -7,6 +7,7 @@ Tutorials:
 * [[Converting source models]]
 * [[Playing sounds using the animation event]]
 * [[Video Tutorials]]
+* [[Hosting Custom Content on GitHub]]
 
 Advanced:
 * [[Complete Outfit Examples]]
