@@ -1,5 +1,7 @@
 # How can I restrict PAC to donators only?
-```hook.Add("PrePACConfigApply", "donators only", function(ply, outfit_data)
+
+```
+hook.Add("PrePACConfigApply", "donators only", function(ply, outfit_data)
 	if not ply:IsDonator() then
 		return false, "give us money!"
 	end
