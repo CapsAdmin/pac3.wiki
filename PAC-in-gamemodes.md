@@ -1,10 +1,32 @@
-# How can I restrict pac to donators only?
-	hook.Add("PrePACConfigApply", "donators only", function(ply, outfit_data)
-		if not ply:IsDonator() then
-			return false, "give us money!"
-		end
-	end)
+# How can I restrict PAC to donators only?
+```hook.Add("PrePACConfigApply", "donators only", function(ply, outfit_data)
+	if not ply:IsDonator() then
+		return false, "give us money!"
+	end
+end)```
 the code should be in lua/autorun/server/
+
+# How can I restrict PAC to certain ranks?
+
+```
+-- add/chnage rank names here
+local ranks = {
+	"moderators",
+	"developers",
+	"donators",
+	"admins",
+	"superadmins",
+	"owners",
+}
+hook.Add("PrePACConfigApply", "PACRankRestrict", function(ply)
+	for _,rank in pairs(ranks) do
+		if not ply:GetUserGroup() == rank then
+			return false, "Insufficient rank to use PAC."
+		end
+	end
+end)```
+
+Make sure to add a hook for `PrePACEditorOpen` if you also need the editor restricted. (just copy the hook portion and replace `PrePACConfigApply` with `PrePACEditorOpen`)
 
 # How can I restrict camera movement?
 set pac_restrictions on the server to 1
