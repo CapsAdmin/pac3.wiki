@@ -5,7 +5,8 @@ hook.Add("PrePACConfigApply", "donators only", function(ply, outfit_data)
 	if not ply:IsDonator() then
 		return false, "give us money!"
 	end
-end)```
+end)
+```
 the code should be in lua/autorun/server/
 
 # How can I restrict PAC to certain ranks?
@@ -26,7 +27,8 @@ hook.Add("PrePACConfigApply", "PACRankRestrict", function(ply)
 			return false, "Insufficient rank to use PAC."
 		end
 	end
-end)```
+end)
+```
 
 Make sure to add a hook for `PrePACEditorOpen` if you also need the editor restricted. (just copy the hook portion and replace `PrePACConfigApply` with `PrePACEditorOpen`)
 
