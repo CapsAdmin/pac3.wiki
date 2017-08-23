@@ -22,11 +22,9 @@ local ranks = {
 	"owners",
 }
 hook.Add("PrePACConfigApply", "PACRankRestrict", function(ply)
-	for _,rank in pairs(ranks) do
-		if not ply:GetUserGroup() == rank then
-			return false, "Insufficient rank to use PAC."
-		end
-	end
+	if not ranks[ply:GetUserGroup()] then
+              return false,"Insufficient rank to use PAC."
+        end
 end)
 ```
 
