@@ -12,7 +12,7 @@ the code should be in lua/autorun/server/
 # How can I restrict PAC to certain ranks?
 
 ```
--- add/chnage rank names here
+-- add/change rank names here in the same format
 local ranks = {
 	["moderators"] = true,
 	["developers"] = true,
