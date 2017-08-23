@@ -28,7 +28,7 @@ hook.Add("PrePACConfigApply", "PACRankRestrict", function(ply)
 end)
 ```
 
-Make sure to add a hook for `PrePACEditorOpen` if you also need the editor restricted. (just copy the hook portion and replace `PrePACConfigApply` with `PrePACEditorOpen`)
+Make sure to add a hook for `PrePACEditorOpen` if you also need the editor restricted. Keep in mind `PrePACEditorOpen` is a clientside hook. (just copy the hook portion and replace `PrePACConfigApply` with `PrePACEditorOpen`)
 
 # How can I restrict camera movement?
 set pac_restrictions on the server to 1
