@@ -14,12 +14,12 @@ the code should be in lua/autorun/server/
 ```
 -- add/chnage rank names here
 local ranks = {
-	"moderators",
-	"developers",
-	"donators",
-	"admins",
-	"superadmins",
-	"owners",
+	["moderators"] = true,
+	["developers"] = true,
+	["donators"] = true,
+	["admins"] = true,
+	["superadmin"] = true,
+	["owners"] = true,
 }
 hook.Add("PrePACConfigApply", "PACRankRestrict", function(ply)
 	if not ranks[ply:GetUserGroup()] then
