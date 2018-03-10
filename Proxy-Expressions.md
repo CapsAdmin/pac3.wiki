@@ -1,7 +1,7 @@
-#Proxy Expressions#
+# Proxy Expressions
 This page will show you every function for expressions within the proxy part.
 
-##Functions##
+## Functions
 * owner_position - Position of the part owner
 * owner_fov - Field of View (FOV) of the owner
 * visible - Is the part visible within x radius - `visible(radius)`
@@ -41,7 +41,7 @@ This page will show you every function for expressions within the proxy part.
 * hsv_to_color - Converts HSV value into RGB value `hsv_to_color(h,s,v)`
 * lerp - Lerp from one value to another - `lerp(speed,valuea,valueb)`
 
-##Math functions##
+## Math functions
 * none - Self explanatory
 * [sin](http://wiki.garrysmod.com/page/math/sin) - Sine - Example: `sin(time())*10` will create a fade
 * [cos](http://wiki.garrysmod.com/page/math/cos) - Cosine - Example: `cos(time())*10` will create a slower fade effect
