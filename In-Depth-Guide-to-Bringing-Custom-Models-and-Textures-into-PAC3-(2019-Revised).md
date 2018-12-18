@@ -3,6 +3,7 @@
 ![](https://dl.dropboxusercontent.com/s/xskmc8mf8qupgoq/goblin%20ameno%20steam.png)
 
 ## Edited March 7th 2016 to update the method with how Dropbox works now, and to remove info about the recently/soon to be defunct Copy website.
+## Edited December 2018 to change a few things around relating to gma extraction and to add general pointers for bodygrouped models and dropbox links.
 
 (I am attempting to adapt this guide from a thread I made on a phpBB forum)
 
