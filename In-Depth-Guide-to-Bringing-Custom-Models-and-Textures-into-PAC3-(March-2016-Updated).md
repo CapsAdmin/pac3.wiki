@@ -1,6 +1,6 @@
-*Guide by Ameno*
+*Guide by Ameno, originally made in 2014*
 
-![](https://dl.dropbox.com/s/lmfp9u2qwgydvyf/2016-01-17_19-15-07.png?dl=0)
+![](https://dl.dropboxusercontent.com/s/yqxzyiheak1oj41/MOSHED-2018-11-29-14-54-16.gif)
 
 ## Edited March 7th 2016 to update the method with how Dropbox works now, and to remove info about the recently/soon to be defunct Copy website.
 
@@ -25,7 +25,7 @@ When you convert a model to an OBJ, all the bones vanish. The reason you see som
 
 
 * Import models that have multiple textures.
-As you know, you can only apply ONE texture to a model with PAC. A common example of this is importing a model that consists of metal and then glass. Usually the glass would be a different texture, so if you applied the metal texture, it would look really fucky. Again, you CAN do this flawlessly if you use a modeling program to cut up the polygons based on the material they're using, and export them each as their own model (Like cutting the windows out of a vehicle model).
+As you know, you can only apply ONE texture to a model with PAC. A common example of this is importing a model that consists of metal and then glass. Usually the glass would be a different texture, so if you applied the metal texture, it would look really off. You CAN do this flawlessly if you use a modeling program to cut up the polygons based on the material they're using, and export them each as their own model (Like cutting the windows out of a vehicle model).
 
 
 
@@ -43,48 +43,23 @@ Crafty is a multi-purpose program. In this case, you will be using it to open Mo
 
 
 ### STEP 3 (Skip step if you don't want something from a Workshop addon)
-[GET GMAD EXTRACTOR](http://www.treesoft.dk/gmod/gmad/):
-Use this program if you plan on using models and materials from your WORKSHOP addons. You don't need this if you find your models and materials elsewhere.
-When you subscribe to a workshop addon, it will appear in your Addons folder as a .gma file. This is basically a .zip or .rar archive, except it's a special Garry's Mod specific format that requires the GMAD Extractor to open and extract it.
-
-
-### STEP 4 - GETTING MODELS AND MATERIALS FROM WORKSHOP ADDONS (SKIP IF YOU DON'T WANT A MODEL FROM A WORKSHOP ADDON:
-Subscribe to the workshop addon you want. In order for it to actually download, you need to launch Garry's Mod and let it stop locking up (It is downloading or unpacking the workshop addon).
-
-At this point, you'll likely have a .gma file for it in your addons folder. Open GMAD Extractor and you should be greeted with this screen if everything worked properly:
-
-![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu10.png)
-
-Next, click on Open. You should now be greeted with this screen: 
-![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu11.png)
-
-Next, click on Browse. A browsing window should now pop up. Navigate to your addons folder
-* Steam\steamapps\common\GarrysMod\garrysmod\addons
-* NOT
-* Steam\steamapps\USERNAME\GarrysMod\garrysmod\addons
- 
-and find the .gma file associated with the addon you want:
-![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu13.png)
-
-In this case, I subscribed to Payday2 Clown masks. I want to open it. So I find it in my addons folder, and double click it. So the GMA file should now appear in the extractor like this:
-![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu14.png)
-
-Double click on the listing you want, in this case, it's the Clown Masks. Or click on it once, and then hit SELECT. You should now be back at the main screen, but with this: 
-![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu15.png)
-
-Click on EXTRACT ALL. Pick any folder you want to extract it to. In this case, I am going to make a folder called Payday 2 masks somewhere, and extract them there.
-Now that this is done, navigate to where you extracted it to. This is everything that was inside that .gma file you extracted.
+This is for if you plan on using models and materials from your WORKSHOP addons. You don't need this if you find your models and materials elsewhere.
+When you subscribe to a workshop addon, launch your game, and go through the mounting process on the main menu, it will appear in your Addons (steamapps\common\GarrysMod\garrysmod\addons) folder as a .gma file. This is basically a .zip or .rar archive, except it's a special Garry's Mod specific format that requires an extractor to open and extract it.
+If you want to extract a gma, in Windows, try to open the gma, and tell it to use the program gmad.exe in steamapps\common\GarrysMod\bin. If you run a .gma through gmad.exe, it will extract into addons under the same name as the .gma. Should contain the models and materials.
 
 
 
 ### STEP 5- TURNING YOUR MODELS INTO OBJ'S AND TEXTURES/MATERIALS INTO JPG'S.:
-Next. Find the model you want (If you were using Step 4, find where you extracted the model to). The name depends on who originally made the file. The names can be proper, or they can be completely random. In this case, I want Hoxton's mask:
+Next. Find the model you want (models folder with the .mdl file and etc, if you were using Step 4, find where you extracted the model to). In this case, I want Hoxton's mask:
 ![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu16.png)
 
 You want to open the .mdl file. It should have a green icon over it like mine does in that screenshot. If it doesn't you want to right click it, and open with program -> Crafty.
 
 Once you open the model with Crafty, it should look like this:
 ![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu17.png)
+
+**As a sidenote, if the model isn't what you expected, it could be a heavily bodygrouped model. As an example, let's say you have some character model, you open it, and it only appears as a floating head or a body without a head, it's because the model was compiled with bodygroups. I will not cover bodygroup extraction in this guide, but what you need to know is you need a source modeling toolkit/program called crowbar, and you need to decompile the model, you will get .smd files, you convert the smd's into obj's. In a lot of cases though, they lose textures and I personally never figured out how to remap textures**
+
 
 If you click and drag around and use WASD on the black box, it's like using the PAC camera. You can get a view of the model. Using this method, the model WILL NOT have any textures. So you will have to hope it's the right model. Next, you click on File -> Export. Choose where you want to export the model, and save the file type as an OBJ file. Name it whatever you want, in this case, I will name this Hoxton Mask.
 ![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu18.png)
@@ -108,6 +83,7 @@ Now that you have your model and material/texture as an OBJ and JPEG file, you w
 ![](http://i55.servimg.com/u/f55/18/38/87/56/pac_gu20.png)
 
 
+**This section may be slightly old or off, the gist of it is you need the direct public links to texture, and a direct (dl) or www. link to the obj on Dropbox**
 Alright, so let's say you want to use the OBJ in PAC. Click on the listing for the OBJ you want in dropbox (In this case, it's the Headless Horsemann's head) and click on ![](https://dl.dropboxusercontent.com/s/82uplzfqued2ocf/2016-03-07_15-28-16.png?dl=0) the Share button on the right
 * For this screenshot and the next couple, I have updated it in 2016. I am using a different model as an example here.
 
@@ -130,7 +106,7 @@ go back to the model in PAC, and paste the texture URL with dl. instead of www. 
 ### After notes:
 * If you apply the texture, and you notice it looks extremely blocky/pixelated, change the "Texture Filter" field on that model in PAC to 2. 2 will smooth out the texture and make it look nicer. Every other number does nothing.
 
-* Sometimes a texture will load up completely black, or another player will say they see a black texture, while you or another say it's loading up fine. It's different for every player, and it happens a lot more often if the JPG isn't exactly 1024x1024 in size. You can also try 512x512 or even 256x256 dimensions if you're still having problems. Texture quality maybe look worse...
+* Sometimes a texture will load up completely black, or another player will say they see a black texture, while you or another say it's loading up fine. It's different for every player, and it happens a lot more often if the JPG isn't exactly 1024x1024 in size. You can also try 512x512 or even 256x256 dimensions if you're still having problems. Texture quality may look worse...
 
 * If a model just simply doesn't show up, or it's all broken and mangled looking, it's either too large in filesize, or it just won't work. Happened to me a couple times. (Try not use an OBJ larger than 2MB. I have had it happen to me on a 1.5MB model once.)
 
