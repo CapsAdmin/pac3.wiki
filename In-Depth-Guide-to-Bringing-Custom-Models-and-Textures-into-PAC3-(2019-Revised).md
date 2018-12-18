@@ -1,6 +1,6 @@
 *Guide by Ameno, originally made in 2014*
 
-![](https://dl.dropboxusercontent.com/s/yqxzyiheak1oj41/MOSHED-2018-11-29-14-54-16.gif)
+![](https://dl.dropboxusercontent.com/s/xskmc8mf8qupgoq/goblin%20ameno%20steam.png)
 
 ## Edited March 7th 2016 to update the method with how Dropbox works now, and to remove info about the recently/soon to be defunct Copy website.
 
