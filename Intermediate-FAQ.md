@@ -13,7 +13,7 @@ You can also use hide entity but it uses a different method of hiding the player
 4. Add a head bone to the head ragdoll and size it to 1000 so it will look like a stick man.
 5. On the body ragoll add a head bone and change its size until you cant see it anymore.
 
-That's the basics of it. Try mot to change the head size to 0.001 because it will mess up the neck.
+That's the basics of it. Try not to change the head size to 0.001 because it will mess up the neck.
 
 
 ## Where are outfits stored?
