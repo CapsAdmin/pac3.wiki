@@ -19,5 +19,6 @@ Documentation:
 * [[Proxy Expressions]]
 
 External Links:
+* [PAC3 Wiki](https://wiki.pac3.info)
 * [Facepunch Thread](http://facepunch.com/showthread.php?t=1251238)
 * [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=104691717)
