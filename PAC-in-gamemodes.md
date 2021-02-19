@@ -7,7 +7,7 @@ hook.Add("PrePACConfigApply", "donators only", function(ply, outfit_data)
 	end
 end)
 ```
-the code should be in lua/autorun/server/myscript.lua
+the code should be in `garrysmod/addons/pac_for_donators_only/lua/autorun/server/pac_for_donators_only.lua`
 
 # How can I restrict PAC to certain ranks?
 
